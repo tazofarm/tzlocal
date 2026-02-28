@@ -1,0 +1,29 @@
+
+{
+  "name": "tzlocalback",
+  "version": "1.0.0",
+  "description": "tzlocal backend API server (Express + MongoDB)",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon src/main.js",
+    "start": "node src/main.js"
+  },
+  "keywords": [
+    "tzlocal",
+    "backend",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mongoose": "^9.2.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
